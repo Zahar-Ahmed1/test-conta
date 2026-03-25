@@ -1,0 +1,1 @@
+import{B as i}from"./chunk-VXW55CB4.js";var a=(()=>{class e{transform(t){if(!t)return"";let r=typeof t=="string"?new Date(t):t;return new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"2-digit",year:"numeric"}).format(r)}static{this.\u0275fac=function(r){return new(r||e)}}static{this.\u0275pipe=i({name:"appDate",type:e,pure:!0,standalone:!0})}}return e})();export{a};

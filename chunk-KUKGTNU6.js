@@ -1,0 +1,1 @@
+import{B as n}from"./chunk-VXW55CB4.js";var i=(()=>{class r{transform(t){let e=typeof t=="number"?t:0;return new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(e)}static{this.\u0275fac=function(e){return new(e||r)}}static{this.\u0275pipe=n({name:"appCurrency",type:r,pure:!0,standalone:!0})}}return r})();export{i as a};
